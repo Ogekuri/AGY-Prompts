@@ -1,7 +1,7 @@
 ---
 description: "Refactor implementation internals while preserving requirements and observable behavior."
 argument-hint: "Describe the desired internal improvement."
-version: "0.12.24"
+version: "0.13.0"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >
