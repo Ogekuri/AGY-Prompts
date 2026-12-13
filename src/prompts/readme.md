@@ -1,7 +1,7 @@
 ---
 description: "Update the root README using evidence of externally visible behavior."
 argument-hint: "Optionally describe additional README edits."
-version: "0.0.0"
+version: "0.0.1"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >

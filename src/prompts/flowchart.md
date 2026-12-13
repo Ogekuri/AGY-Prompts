@@ -1,7 +1,7 @@
 ---
 description: "Generate a Mermaid flowchart of the primary execution flow from source evidence."
 argument-hint: "No input required; analyzes the project source."
-version: "0.0.0"
+version: "0.0.1"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >
