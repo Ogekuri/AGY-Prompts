@@ -1,7 +1,7 @@
 ---
 description: "Audit every requirement against implementation evidence and report compliance gaps."
 argument-hint: "Optionally identify the requirements or context to check."
-version: "0.0.1"
+version: "0.0.2"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >

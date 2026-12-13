@@ -1,7 +1,7 @@
 ---
 description: "Generate and validate an SRS from existing repository implementation evidence."
 argument-hint: "No input required; uses the existing project source."
-version: "0.0.1"
+version: "0.0.2"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >

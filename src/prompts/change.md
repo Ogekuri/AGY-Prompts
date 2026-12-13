@@ -1,7 +1,7 @@
 ---
 description: "Update requirements for a requested behavior change, then implement and verify the traced changes."
 argument-hint: "Describe the requested behavior change."
-version: "0.0.1"
+version: "0.0.2"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >

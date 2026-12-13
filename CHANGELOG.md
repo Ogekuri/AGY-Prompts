@@ -1,11 +1,12 @@
 # Changelog
 
-## [0.0.1](https://github.com/Ogekuri/AGY-Prompts/releases/tag/v0.0.1) - 2026-12-13
+## [0.0.2](https://github.com/Ogekuri/AGY-Prompts/releases/tag/v0.0.2) - 2026-12-13
 ### ⛰️  Features
 - Init version number to 0.0.0.
 - Initial Commit.
 
 ### 🐛  Bug Fixes
+- Fix project name.
 - Fix promtps version numbers.
 
 ### 🚜  Changes
@@ -15,6 +16,6 @@
 
 # History
 
-- \[0.0.1\]: https://github.com/Ogekuri/AGY-Prompts/releases/tag/v0.0.1
+- \[0.0.2\]: https://github.com/Ogekuri/AGY-Prompts/releases/tag/v0.0.2
 
-[0.0.1]: https://github.com/Ogekuri/AGY-Prompts/releases/tag/v0.0.1
+[0.0.2]: https://github.com/Ogekuri/AGY-Prompts/releases/tag/v0.0.2

@@ -1,7 +1,7 @@
 ---
 description: "Renumber SRS requirement IDs deterministically while preserving requirement text and order."
 argument-hint: "No input required; operates on the existing SRS."
-version: "0.0.1"
+version: "0.0.2"
 compatibility:
   agy-usereq: "%%AGYUSEREQVERSION%%"
 usage: >
